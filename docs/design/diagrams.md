@@ -1,4 +1,4 @@
-# System Diagrams
+<img width="1091" height="425" alt="image" src="https://github.com/user-attachments/assets/019fdaa5-f0ef-4963-aef9-839f8e464da4" /># System Diagrams
 
 ## Container view
 
@@ -40,9 +40,9 @@ sequenceDiagram
   A->>API: Publish(shared draft, publish_anyway)
   API->>DB: Verify role, shared draft state, and warnings
   alt warning needs confirmation
-    API-->>A: 422; publish_anyway required
+    API-->>A: 422 - publish_anyway required
   else eligible
-    API->>DB: Begin transaction; promote snapshot/current pointer
+    API->>DB: Begin transaction, promote snapshot/current pointer
     API->>AUD: Record publisher + publication time
     AUD->>DB: Insert publication event
     API->>DB: Commit
