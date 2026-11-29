@@ -1,5 +1,3 @@
-<img width="1091" height="425" alt="image" src="https://github.com/user-attachments/assets/019fdaa5-f0ef-4963-aef9-839f8e464da4" /># System Diagrams
-
 ## Container view
 
 ```mermaid
